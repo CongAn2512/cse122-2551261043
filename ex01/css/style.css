@@ -1,0 +1,51 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding: 32px 16px;
+    background-color: #ffffff;
+}
+
+.poem-box {
+    width: 640px;
+    max-width: 100%;
+    box-sizing: border-box;
+    background-color: #FFFDE7;
+    border: 1px solid #9E9E9E;
+    padding: 24px;
+    text-align: center;
+}
+
+.poem-box h1 {
+    color: #D40000;
+    background-color: #FFD9E6;
+    font-size: 26px;
+    padding: 6px 0;
+    margin: 0 0 20px 0;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.poem-box p {
+    font-style: italic;
+    text-align: center;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.stanza-blue {
+    color: #0033CC;
+}
+
+.stanza-red {
+    color: #D40000;
+}
+
+.divider {
+    width: 55%;
+    margin: 18px auto;
+    border: none;
+    border-top: 1px solid #0033CC;
+}
