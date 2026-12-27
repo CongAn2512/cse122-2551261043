@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f4f6f9;
+  background-image: url("../images/Nen.gif");
+  background-repeat: repeat;
+  padding: 24px 12px;
+}
+
+.khung-bai {
+  width: 420px;
+  max-width: 100%;
+  background-color: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+}
+
+.to-lich {
+  background-color: #FFFFFF;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px 12px;
+  text-align: center;
+}
+
+.nam {
+  font-size: 14px;
+  color: #C62828;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.thang {
+  font-size: 18px;
+  color: #1565C0;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.ngay {
+  font-size: 52px;
+  font-weight: bold;
+  color: #C62828;
+  line-height: 1.05;
+  margin-bottom: 6px;
+}
+
+.thu {
+  font-size: 18px;
+  color: #1565C0;
+  font-weight: 700;
+}
+
+.chao {
+  font-size: 17px;
+  font-style: italic;
+  color: #C62828;
+  font-weight: 700;
+  text-align: center;
+  margin: 16px 0;
+}
+
+#form-lich {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  border: 2px solid #1565C0;
+  border-radius: 8px;
+  padding: 14px 16px;
+  background-color: #FFFFFF;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.o-nhap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+}
+
+.o-nhap label {
+  font-size: 14px;
+  color: #111111;
+}
+
+.o-nhap input {
+  width: 100%;
+  padding: 6px 4px;
+  text-align: center;
+  font-size: 14px;
+  border: 1px solid #bdbdbd;
+  border-radius: 4px;
+}
+
+.nut-in {
+  background-color: #546e7a;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.nut-in:hover {
+  background-color: #455a64;
+}
