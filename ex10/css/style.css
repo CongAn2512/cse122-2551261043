@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f0f4f8;
+  color: #1e293b;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 16px;
+}
+
+.the-form {
+  width: 660px;
+  max-width: 100%;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.dau-form {
+  background-color: #0f766e;
+  color: #FFFFFF;
+  padding: 20px 26px;
+}
+
+.dau-form h1 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.dau-form p {
+  font-size: 14px;
+  color: #e6fffa;
+}
+
+.than-form {
+  padding: 22px 26px 26px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.nhom-truong {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.dong-2-cot .nhom-truong {
+  margin-bottom: 0;
+}
+
+.nhom-truong label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #334155;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 14.5px;
+  color: #0f172a;
+  background-color: #FFFFFF;
+  padding: 10px 12px;
+  width: 100%;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14);
+}
+
+textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.dong-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0 20px;
+}
+
+.dong-checkbox input[type="checkbox"] {
+  width: auto;
+  padding: 0;
+  accent-color: #2563eb;
+}
+
+.dong-checkbox label {
+  font-size: 14px;
+  color: #1e293b;
+  cursor: pointer;
+}
+
+.nhom-nut {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nut-gui,
+.nut-xoa {
+  border: none;
+  border-radius: 6px;
+  padding: 10px 22px;
+  font: inherit;
+  font-size: 14.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nut-gui {
+  background-color: #0f766e;
+  color: #FFFFFF;
+}
+
+.nut-gui:hover {
+  background-color: #0d625b;
+}
+
+.nut-xoa {
+  background-color: #e2e8f0;
+  color: #1e293b;
+}
+
+.nut-xoa:hover {
+  background-color: #cbd5e1;
+}
